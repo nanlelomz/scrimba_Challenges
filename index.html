@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <div class="scoreboard">
+
+        <div id="timer" class="timer">12:00</div>
+
+        <div class="container" id="home-box">
+            <h1 class="title">HOME</h1>
+            <div id="home-score" class="score">0</div>
+            <div class="btn-group">
+                <button onclick="addHome(1)">+1</button>
+                <button onclick="addHome(2)">+2</button>
+                <button onclick="addHome(3)">+3</button>
+            </div>
+        </div>
+
+        <div class="container" id="guest-box">
+            <h1 class="title">GUEST</h1>
+            <div id="guest-score" class="score">0</div>
+            <div class="btn-group">
+                <button onclick="addGuest(1)">+1</button>
+                <button onclick="addGuest(2)">+2</button>
+                <button onclick="addGuest(3)">+3</button>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button onclick="resetScore()" class="control-btn">Reset Score</button>
+            <button onclick="startTimer()" class="control-btn">Start</button>
+            <button onclick="pauseTimer()" class="control-btn">Pause</button>
+            <button onclick="resetTimer()" class="control-btn">Reset Timer</button>
+        </div>
+
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
